@@ -1,0 +1,1 @@
+{"forwardPorts":[3000],"image":"mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm","name":"AI Affiliate Video Factory","portsAttributes":{"3000":{"label":"Video Factory","onAutoForward":"openBrowser"}},"postCreateCommand":"sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core && npm install"}

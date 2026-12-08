@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "name": "ai-affiliate-video-factory",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "test": "node scripts/smoke-test.mjs",
+    "remotion:render-test": "remotion render remotion/index.jsx AffiliateVideo /tmp/remotion-out.mp4 --frames=0-59 --scale=0.5"
+  },
+  "version": "0.1.0",
+  "devDependencies": {
+    "@remotion/cli": "^4.0.549"
+  }
+}
